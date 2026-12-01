@@ -1,9 +1,9 @@
 {
   "model": "densenet121",
+  "training_phases": 1,
   "total_params": 7043654,
-  "training_minutes": 217.7,
-  "epochs_stage1": 10,
-  "epochs_stage2": 40,
-  "val_accuracy": 0.9701230525970459,
-  "model_size_mb": 44.7
+  "training_minutes": 256.5,
+  "epochs": 30,
+  "val_accuracy": 0.9806678295135498,
+  "model_size_mb": 80.9
 }
